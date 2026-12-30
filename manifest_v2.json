@@ -2,15 +2,15 @@
   "item": {
     "id": "com.mk.photo",
     "restype": "quick_app",
-    "name": "风帆相册demo版",
-    "description": "适配REDMI WATCH 5(esim) 「实机测试」\n\n适配XIAOMI BAND 10&11 「理论测试」(不保证100%可运行)\n\n只是半成品 问题比较多  正式版将在在未来发布 尽情期待\n\n有问题欢迎留言!",
+    "name": "风帆相册",
+    "description": "适配REDMI WATCH 5(esim) 「实机测试」\n\n适配XIAOMI BAND 10&11 「理论测试」(不保证100%可运行)\n\n只是半成品 问题比较多 \n\n有问题欢迎留言!",
     "preview": [
       "media/mmexport1798632701881.jpg",
       "media/mmexport1798632700550.jpg",
       "media/mmexport1798632699548.jpg"
     ],
-    "icon": "media/mmexport1798632551007.webp",
-    "cover": "media/mmexport1798632565231.jpg",
+    "icon": "media/photo2_clean.webp",
+    "cover": "media/photo1_clean.jpg",
     "author": [
       {
         "name": "ztr517",
@@ -18,7 +18,7 @@
       },
       {
         "name": "不走弯路.",
-        "bindABAccount": true
+        "bindABAccount": false
       }
     ]
   },
