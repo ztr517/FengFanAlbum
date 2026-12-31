@@ -5,12 +5,15 @@
     "name": "风帆相册",
     "description": "适配REDMI WATCH 5(esim) 「实机测试」\n\n适配XIAOMI BAND 10&11 「理论测试」(不保证100%可运行)\n\n只是半成品 问题比较多 \n\n有问题欢迎留言!",
     "preview": [
-      "media/mmexport1798632701881.jpg",
-      "media/mmexport1798632700550.jpg",
-      "media/mmexport1798632699548.jpg"
+      "media/preview-01-gallery.jpg",
+      "media/preview-02-photo.jpg",
+      "media/preview-03-video.jpg",
+      "media/preview-04-audio.jpg",
+      "media/preview-05-filter.jpg",
+      "media/preview-06-phone.jpg"
     ],
     "icon": "media/photo2_clean.webp",
-    "cover": "media/photo1_clean.jpg",
+    "cover": "media/cover-1200x800.jpg",
     "author": [
       {
         "name": "ztr517",
