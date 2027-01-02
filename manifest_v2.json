@@ -3,7 +3,7 @@
     "id": "com.mk.photo",
     "restype": "quick_app",
     "name": "风帆相册",
-    "description": "适配REDMI WATCH 5(esim) 「实机测试」\n\n适配XIAOMI BAND 10&11 「理论测试」(不保证100%可运行)\n有问题欢迎留言!",
+    "description": "风帆相册是一款面向小米穿戴设备的轻量媒体相册应用，搭配手机端「风帆相册上传器」使用，可方便地将手机里的照片、视频和音乐传输到手表或手环中本地查看与播放。支持 JPG、PNG、WebP 图片，MP4 视频（按 15fps 拆帧，最长 30 秒，保留原音轨）以及 M4A 音频；兼容小米手环 10 / 11、REDMI Watch 5 / 5 eSIM 等设备。使用前需在手机端安装小米运动健康并保持设备连接，打开手表端风帆相册即可开始传输。",
     "preview": [
       "media/ui-empty-illustration.png",
       "media/ui-filter-illustration.png",
@@ -14,7 +14,7 @@
       "media/mmexport1798632701881.jpg"
     ],
     "icon": "media/5771_1798785601.webp",
-    "cover": "media/6025.png",
+    "cover": "media/fengfan_album_banner_v6.jpg",
     "author": [
       {
         "name": "ztr517",
